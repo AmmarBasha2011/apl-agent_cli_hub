@@ -1,0 +1,20 @@
+{
+  "name": "agent_cli_hub",
+  "package": "agent-cli-hub",
+  "version": "1.0.0",
+  "title": "مكتبة agent_cli_hub للغة APL",
+  "description": "مكتبة cli_gateway للغة APL. كلمات عربية للغة APL تلف حزمة cli_gateway.",
+  "entry": "agent_cli_hub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agent-cli-hub"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agent_cli_hub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agent_cli_hub"
+}
