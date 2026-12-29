@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة agent_cli_hub للغة APL
 
 مكتبة cli_gateway للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cli_gateway`.
